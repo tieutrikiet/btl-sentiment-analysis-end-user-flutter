@@ -1,0 +1,2911 @@
+[
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7c3",
+    "name": "Elden Ring",
+    "abbreviation": "ER",
+    "genre": "Action RPG",
+    "release_year": 2022,
+    "developer": "FromSoftware",
+    "platforms": ["PC", "PlayStation", "Xbox"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOXZV8DwvOf3InXx9yEx-h-hbcLEw25jzuZA&s",
+    "description": "An open-world action RPG set in the Lands Between, created in collaboration with George R.R. Martin.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3a",
+        "user_id": "1400001",
+        "rating": 5,
+        "comment": "FromSoftware's masterpiece! Open world Souls is perfect.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3b",
+        "user_id": "1400002",
+        "rating": 5,
+        "comment": "George R.R. Martin's lore combined with Miyazaki's design is incredible!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3c",
+        "user_id": "1400003",
+        "rating": 4,
+        "comment": "Challenging but fair. Death feels like learning opportunity.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3d",
+        "user_id": "1400004",
+        "rating": 5,
+        "comment": "Most beautiful game world I've ever explored. Breathtaking!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3e",
+        "user_id": "1400005",
+        "rating": 3,
+        "comment": "Good game but some bosses feel cheap and unfair.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3f",
+        "user_id": "1400006",
+        "rating": 5,
+        "comment": "Build variety is insane! Magic, melee, everything works perfectly.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3g",
+        "user_id": "1400007",
+        "rating": 4,
+        "comment": "Torrent makes exploration so much more enjoyable!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3h",
+        "user_id": "1400008",
+        "rating": 2,
+        "comment": "Too difficult for casual players. Not accessible enough.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3i",
+        "user_id": "1400009",
+        "rating": 5,
+        "comment": "Boss design is phenomenal. Each fight feels epic and unique!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3j",
+        "user_id": "1400010",
+        "rating": 4,
+        "comment": "Multiplayer is fun but invasions can be frustrating.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3k",
+        "user_id": "1400011",
+        "rating": 5,
+        "comment": "The Lands Between is the best open world ever created!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3l",
+        "user_id": "1400012",
+        "rating": 3,
+        "comment": "Great world but some areas feel empty and repetitive.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3m",
+        "user_id": "1400013",
+        "rating": 5,
+        "comment": "Weapon arts system adds incredible depth to combat!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3n",
+        "user_id": "1400014",
+        "rating": 4,
+        "comment": "Spirit Ashes make bosses more manageable for newcomers.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3o",
+        "user_id": "1400015",
+        "rating": 1,
+        "comment": "Overhyped Dark Souls clone. Nothing revolutionary here.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3p",
+        "user_id": "1400016",
+        "rating": 5,
+        "comment": "Soundtrack is hauntingly beautiful. Perfect atmosphere!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3q",
+        "user_id": "1400017",
+        "rating": 4,
+        "comment": "Character creation and customization options are extensive!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3r",
+        "user_id": "1400018",
+        "rating": 3,
+        "comment": "Performance issues on some platforms need fixing.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3s",
+        "user_id": "1400019",
+        "rating": 5,
+        "comment": "Radahn fight is the most epic boss battle in gaming!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c3t",
+        "user_id": "1400020",
+        "rating": 4,
+        "comment": "Replayability is incredible with different build paths!",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.8,
+      "total_reviews": 234,
+      "positive_reviews": 218,
+      "negative_reviews": 16
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7b1",
+    "name": "The Witcher 3: Wild Hunt",
+    "abbreviation": "TW3",
+    "genre": "Action RPG",
+    "release_year": 2015,
+    "developer": "CD Projekt Red",
+    "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnCvplVgyRkD8AmdStKMi6iVnrMpwuIzqyq623rnfYyR6RTmSnhYwjiqEDxcavnzAIV0c&usqp=CAU",
+    "description": "An open-world action role-playing game following Geralt of Rivia's quest to find his adopted daughter.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1a",
+        "user_id": "334455",
+        "rating": 5,
+        "comment": "Masterpiece! Best RPG I've ever played. The story is incredible.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1b",
+        "user_id": "445566",
+        "rating": 5,
+        "comment": "Amazing open world, fantastic quests, and great character development!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1c",
+        "user_id": "556677",
+        "rating": 4,
+        "comment": "Beautiful graphics and engaging storyline. Worth every penny!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1d",
+        "user_id": "667788",
+        "rating": 5,
+        "comment": "Geralt is such a well-written character. The DLCs are amazing too!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1e",
+        "user_id": "778899",
+        "rating": 4,
+        "comment": "Incredible world building and attention to detail.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1f",
+        "user_id": "889900",
+        "rating": 5,
+        "comment": "This game set the bar so high for RPGs. Absolutely phenomenal!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1g",
+        "user_id": "990011",
+        "rating": 4,
+        "comment": "Great combat system and meaningful choices throughout the game.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1h",
+        "user_id": "101112",
+        "rating": 5,
+        "comment": "The side quests are better than most games' main stories!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1i",
+        "user_id": "112223",
+        "rating": 4,
+        "comment": "Excellent voice acting and music. Immersive experience.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1j",
+        "user_id": "223334",
+        "rating": 5,
+        "comment": "Perfect blend of action, story, and exploration!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1k",
+        "user_id": "334445",
+        "rating": 4,
+        "comment": "Love the moral complexity and grey characters.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1l",
+        "user_id": "445556",
+        "rating": 5,
+        "comment": "Blood and Wine DLC alone is worth the price of admission!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1m",
+        "user_id": "556667",
+        "rating": 4,
+        "comment": "Fantastic monster designs and lore. CD Projekt Red outdid themselves.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1n",
+        "user_id": "667778",
+        "rating": 3,
+        "comment": "Good game but combat can feel clunky at times.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1o",
+        "user_id": "778889",
+        "rating": 5,
+        "comment": "The emotional depth of this game is unmatched. Made me cry!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1p",
+        "user_id": "889990",
+        "rating": 4,
+        "comment": "Roach might be weird, but everything else is perfect!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1q",
+        "user_id": "990001",
+        "rating": 2,
+        "comment": "Too overwhelming with all the content. Lost interest.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1r",
+        "user_id": "100112",
+        "rating": 5,
+        "comment": "Gwent alone makes this game worth playing!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1s",
+        "user_id": "111223",
+        "rating": 4,
+        "comment": "Beautiful landscapes and well-crafted world. Highly recommended!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b1t",
+        "user_id": "222334",
+        "rating": 3,
+        "comment": "Great story but some pacing issues in the middle.",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.7,
+      "total_reviews": 287,
+      "positive_reviews": 263,
+      "negative_reviews": 24
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7b2",
+    "name": "Cyberpunk 2077",
+    "abbreviation": "CP2077",
+    "genre": "Action RPG",
+    "release_year": 2020,
+    "developer": "CD Projekt Red",
+    "platforms": ["PC", "PlayStation", "Xbox"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgK020HdJlnxesOkODk-1vJc7aVnM0aBd6Eg&s",
+    "description": "A futuristic action RPG set in the dystopian Night City where you play as a mercenary outlaw.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2a",
+        "user_id": "400001",
+        "rating": 2,
+        "comment": "Buggy mess at launch. Still has issues even after patches.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2b",
+        "user_id": "400002",
+        "rating": 4,
+        "comment": "Great story and visuals on PC, but performance issues on console.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2c",
+        "user_id": "400003",
+        "rating": 1,
+        "comment": "Overpromised and underdelivered. Disappointing.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2d",
+        "user_id": "400004",
+        "rating": 3,
+        "comment": "Night City looks amazing but gameplay is mediocre.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2e",
+        "user_id": "400005",
+        "rating": 4,
+        "comment": "After recent updates, it's actually quite good!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2f",
+        "user_id": "400006",
+        "rating": 2,
+        "comment": "AI is terrible and the world feels empty.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2g",
+        "user_id": "400007",
+        "rating": 5,
+        "comment": "Keanu Reeves alone makes this worth it. Great cyberpunk atmosphere!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2h",
+        "user_id": "400008",
+        "rating": 3,
+        "comment": "Decent game now, but should have been delayed longer at launch.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2i",
+        "user_id": "400009",
+        "rating": 2,
+        "comment": "Still crashes frequently. Not worth full price.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2j",
+        "user_id": "400010",
+        "rating": 4,
+        "comment": "The main story is actually really engaging despite the bugs.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2k",
+        "user_id": "400011",
+        "rating": 1,
+        "comment": "Wasted my money. Should have waited for reviews.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2l",
+        "user_id": "400012",
+        "rating": 3,
+        "comment": "Beautiful graphics but shallow gameplay mechanics.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2m",
+        "user_id": "400013",
+        "rating": 4,
+        "comment": "Playing on high-end PC is a different experience. Looks incredible!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2n",
+        "user_id": "400014",
+        "rating": 2,
+        "comment": "Promised features missing. Feels rushed.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2o",
+        "user_id": "400015",
+        "rating": 3,
+        "comment": "Mixed bag. Some parts brilliant, others frustrating.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2p",
+        "user_id": "400016",
+        "rating": 4,
+        "comment": "Character customization and story choices are great!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2q",
+        "user_id": "400017",
+        "rating": 2,
+        "comment": "Console version is almost unplayable. Stick to PC.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2r",
+        "user_id": "400018",
+        "rating": 3,
+        "comment": "Soundtrack is amazing, gameplay needs work.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2s",
+        "user_id": "400019",
+        "rating": 1,
+        "comment": "Biggest gaming disappointment of the decade.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b2t",
+        "user_id": "400020",
+        "rating": 4,
+        "comment": "Finally stable after patches. Worth trying now!",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 3.2,
+      "total_reviews": 412,
+      "positive_reviews": 198,
+      "negative_reviews": 214
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7b3",
+    "name": "Minecraft",
+    "abbreviation": "MC",
+    "genre": "Sandbox",
+    "release_year": 2011,
+    "developer": "Mojang Studios",
+    "platforms": ["PC", "Mobile", "PlayStation", "Xbox", "Nintendo Switch"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfqoKqJbSoEeAmKvhkY_LVpgvnQbOcZabe9A&s",
+    "description": "A sandbox game where players can build, explore, and survive in a blocky, procedurally generated world.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3a",
+        "user_id": "500001",
+        "rating": 5,
+        "comment": "Endless creativity! My kids and I play this for hours.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3b",
+        "user_id": "500002",
+        "rating": 4,
+        "comment": "Simple graphics but incredibly addictive gameplay.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3c",
+        "user_id": "500003",
+        "rating": 5,
+        "comment": "Perfect game for building and creativity. Love the updates!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3d",
+        "user_id": "500004",
+        "rating": 4,
+        "comment": "Great for multiplayer with friends. So many possibilities!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3e",
+        "user_id": "500005",
+        "rating": 5,
+        "comment": "Educational and fun. Great for all ages!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3f",
+        "user_id": "500006",
+        "rating": 3,
+        "comment": "Graphics are too blocky for my taste but gameplay is solid.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3g",
+        "user_id": "500007",
+        "rating": 5,
+        "comment": "Modding community is incredible! Infinite content.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3h",
+        "user_id": "500008",
+        "rating": 4,
+        "comment": "Redstone engineering is mind-blowing. Love the complexity!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3i",
+        "user_id": "500009",
+        "rating": 5,
+        "comment": "Best sandbox game ever created. Timeless classic!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3j",
+        "user_id": "500010",
+        "rating": 4,
+        "comment": "Peaceful mode is perfect for relaxation and building.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3k",
+        "user_id": "500011",
+        "rating": 2,
+        "comment": "Too repetitive for me. Gets boring after a while.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3l",
+        "user_id": "500012",
+        "rating": 5,
+        "comment": "Amazing survival mechanics and exploration elements!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3m",
+        "user_id": "500013",
+        "rating": 4,
+        "comment": "The Nether update was fantastic. Keep them coming!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3n",
+        "user_id": "500014",
+        "rating": 5,
+        "comment": "Cross-platform play is seamless. Great job Mojang!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3o",
+        "user_id": "500015",
+        "rating": 3,
+        "comment": "Good game but can be overwhelming for new players.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3p",
+        "user_id": "500016",
+        "rating": 4,
+        "comment": "Enchanting system adds great depth to the game.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3q",
+        "user_id": "500017",
+        "rating": 5,
+        "comment": "Building massive structures is so satisfying!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3r",
+        "user_id": "500018",
+        "rating": 1,
+        "comment": "Don't understand the hype. Too simple for me.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3s",
+        "user_id": "500019",
+        "rating": 4,
+        "comment": "Love the villages and trading mechanics. Great world building!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b3t",
+        "user_id": "500020",
+        "rating": 5,
+        "comment": "Therapeutic and creative. Perfect stress relief game!",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.5,
+      "total_reviews": 523,
+      "positive_reviews": 471,
+      "negative_reviews": 52
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7b4",
+    "name": "League of Legends",
+    "abbreviation": "LoL",
+    "genre": "MOBA",
+    "release_year": 2009,
+    "developer": "Riot Games",
+    "platforms": ["PC", "Mac"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZO2GzM0dewPAuLaVzyeynrTclfpZnjX6a0Q&s",
+    "description": "A multiplayer online battle arena game where teams of champions battle to destroy the enemy nexus.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4a",
+        "user_id": "600001",
+        "rating": 5,
+        "comment": "Best MOBA ever! Incredible champion design and strategy depth.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4b",
+        "user_id": "600002",
+        "rating": 2,
+        "comment": "Community is extremely toxic. Ruins the experience.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4c",
+        "user_id": "600003",
+        "rating": 4,
+        "comment": "Great competitive gameplay but steep learning curve.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4d",
+        "user_id": "600004",
+        "rating": 5,
+        "comment": "Worlds tournament is amazing! Love the esports scene.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4e",
+        "user_id": "600005",
+        "rating": 3,
+        "comment": "Good game but can be frustrating with bad teammates.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4f",
+        "user_id": "600006",
+        "rating": 4,
+        "comment": "Constant updates keep the game fresh. Love new champions!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4g",
+        "user_id": "600007",
+        "rating": 1,
+        "comment": "Pay-to-win skins give unfair advantages. Not balanced.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4h",
+        "user_id": "600008",
+        "rating": 5,
+        "comment": "Free-to-play done right! Fair monetization system.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4i",
+        "user_id": "600009",
+        "rating": 4,
+        "comment": "Ranked system is challenging and rewarding. Love climbing!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4j",
+        "user_id": "600010",
+        "rating": 2,
+        "comment": "Too much time investment required. Matches too long.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4k",
+        "user_id": "600011",
+        "rating": 5,
+        "comment": "Amazing champion diversity. 160+ unique characters!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4l",
+        "user_id": "600012",
+        "rating": 4,
+        "comment": "Great with friends but solo queue can be hell.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4m",
+        "user_id": "600013",
+        "rating": 3,
+        "comment": "Meta changes too frequently. Hard to keep up.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4n",
+        "user_id": "600014",
+        "rating": 4,
+        "comment": "Arcane series made me appreciate the lore more!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4o",
+        "user_id": "600015",
+        "rating": 5,
+        "comment": "Best teamwork game ever. Communication is key!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4p",
+        "user_id": "600016",
+        "rating": 2,
+        "comment": "Smurfs ruin low-level gameplay. Matchmaking needs work.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4q",
+        "user_id": "600017",
+        "rating": 4,
+        "comment": "ARAM mode is perfect for casual fun!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4r",
+        "user_id": "600018",
+        "rating": 3,
+        "comment": "Good mechanics but community attitude needs improvement.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4s",
+        "user_id": "600019",
+        "rating": 5,
+        "comment": "Incredible skin quality and champion abilities. Well crafted!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b4t",
+        "user_id": "600020",
+        "rating": 4,
+        "comment": "Addictive gameplay loop. One more game always turns into five!",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.1,
+      "total_reviews": 689,
+      "positive_reviews": 524,
+      "negative_reviews": 165
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7b5",
+    "name": "Grand Theft Auto V",
+    "abbreviation": "GTA5",
+    "genre": "Action-Adventure",
+    "release_year": 2013,
+    "developer": "Rockstar Games",
+    "platforms": ["PC", "PlayStation", "Xbox"],
+    "image": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png",
+    "description": "An open-world action-adventure game set in the fictional city of Los Santos.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5a",
+        "user_id": "700001",
+        "rating": 5,
+        "comment": "Masterpiece of open-world design! Los Santos feels alive.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5b",
+        "user_id": "700002",
+        "rating": 4,
+        "comment": "Great heist missions and character switching mechanics!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5c",
+        "user_id": "700003",
+        "rating": 5,
+        "comment": "GTA Online is endlessly entertaining with friends!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5d",
+        "user_id": "700004",
+        "rating": 4,
+        "comment": "Incredible detail in every aspect. Rockstar outdid themselves!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5e",
+        "user_id": "700005",
+        "rating": 3,
+        "comment": "Good game but online can be toxic with griefers.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5f",
+        "user_id": "700006",
+        "rating": 5,
+        "comment": "Best satire of American culture. Hilarious writing!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b5d5e6f7b5g",
+        "user_id": "700007",
+        "rating": 2,
+        "comment": "Too much focus on online. Single player felt abandoned.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5h",
+        "user_id": "700008",
+        "rating": 4,
+        "comment": "Trevor is psychotic but somehow likeable. Great characters!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5i",
+        "user_id": "700009",
+        "rating": 5,
+        "comment": "Still playing after 10 years! Timeless classic.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5j",
+        "user_id": "700010",
+        "rating": 4,
+        "comment": "Vehicle variety is insane. Love collecting rare cars!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5k",
+        "user_id": "700011",
+        "rating": 3,
+        "comment": "Loading times are terrible, especially on older consoles.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5l",
+        "user_id": "700012",
+        "rating": 5,
+        "comment": "Radio stations are phenomenal! Best game soundtrack ever.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5m",
+        "user_id": "700013",
+        "rating": 4,
+        "comment": "Missions are varied and creative. Bank heists are thrilling!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5n",
+        "user_id": "700014",
+        "rating": 2,
+        "comment": "Shark cards make online pay-to-win. Disappointing monetization.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5o",
+        "user_id": "700015",
+        "rating": 4,
+        "comment": "First-person mode adds new dimension to gameplay!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5p",
+        "user_id": "700016",
+        "rating": 5,
+        "comment": "Modding community keeps this game fresh and exciting!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5q",
+        "user_id": "700017",
+        "rating": 3,
+        "comment": "Good graphics but story could have been longer.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5r",
+        "user_id": "700018",
+        "rating": 4,
+        "comment": "Online heists with crew are the best multiplayer experience!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5s",
+        "user_id": "700019",
+        "rating": 5,
+        "comment": "Physics engine is incredible. Crashes feel so realistic!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b5t",
+        "user_id": "700020",
+        "rating": 1,
+        "comment": "Overrated. Same repetitive formula as previous games.",
+        "label": "negative"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.3,
+      "total_reviews": 456,
+      "positive_reviews": 389,
+      "negative_reviews": 67
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7b6",
+    "name": "Among Us",
+    "abbreviation": "AU",
+    "genre": "Social Deduction",
+    "release_year": 2018,
+    "developer": "InnerSloth",
+    "platforms": ["PC", "Mobile", "PlayStation", "Xbox", "Nintendo Switch"],
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/capsule_616x353.jpg?t=1757444903",
+    "description": "A multiplayer social deduction game where players work together to complete tasks while identifying impostors.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6a",
+        "user_id": "800001",
+        "rating": 4,
+        "comment": "Simple but brilliant! Great party game with friends.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6b",
+        "user_id": "800002",
+        "rating": 5,
+        "comment": "Became a cultural phenomenon! Everyone was playing this.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6c",
+        "user_id": "800003",
+        "rating": 3,
+        "comment": "Fun initially but gets repetitive after a while.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6d",
+        "user_id": "800004",
+        "rating": 4,
+        "comment": "Perfect for online game nights during lockdown!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6e",
+        "user_id": "800005",
+        "rating": 2,
+        "comment": "Too many hackers and cheaters ruin the experience.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6f",
+        "user_id": "800006",
+        "rating": 5,
+        "comment": "Love the psychological aspect! Reading people is key.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6g",
+        "user_id": "800007",
+        "rating": 4,
+        "comment": "Cross-platform play makes it accessible to everyone!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6h",
+        "user_id": "800008",
+        "rating": 3,
+        "comment": "Good concept but needs more maps and features.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6i",
+        "user_id": "800009",
+        "rating": 4,
+        "comment": "Emergency meetings create such intense discussions!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6j",
+        "user_id": "800010",
+        "rating": 1,
+        "comment": "Overrated trend game. Nothing special about it.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6k",
+        "user_id": "800011",
+        "rating": 5,
+        "comment": "Great for kids and adults alike. Family-friendly fun!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6l",
+        "user_id": "800012",
+        "rating": 4,
+        "comment": "Being impostor is so thrilling! Love the deception element.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6m",
+        "user_id": "800013",
+        "rating": 2,
+        "comment": "Gets boring quickly. Limited content and replay value.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6n",
+        "user_id": "800014",
+        "rating": 4,
+        "comment": "Tasks are simple but voting phase is where it shines!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6o",
+        "user_id": "800015",
+        "rating": 3,
+        "comment": "Cute art style but gameplay can feel shallow.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6p",
+        "user_id": "800016",
+        "rating": 5,
+        "comment": "Memes and cultural impact were incredible! Sus!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6q",
+        "user_id": "800017",
+        "rating": 4,
+        "comment": "Voice chat makes it even more fun and chaotic!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6r",
+        "user_id": "800018",
+        "rating": 2,
+        "comment": "Random lobbies are full of trolls and leavers.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6s",
+        "user_id": "800019",
+        "rating": 4,
+        "comment": "Simple mechanics but requires real social skills!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b6t",
+        "user_id": "800020",
+        "rating": 3,
+        "comment": "Fun party game but hype has died down significantly.",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 3.9,
+      "total_reviews": 334,
+      "positive_reviews": 267,
+      "negative_reviews": 67
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7b7",
+    "name": "Red Dead Redemption 2",
+    "abbreviation": "RDR2",
+    "genre": "Action-Adventure",
+    "release_year": 2018,
+    "developer": "Rockstar Games",
+    "platforms": ["PC", "PlayStation", "Xbox"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_O6cP5kd-KnFwJiY7RPh1cCq6z3LyKbAjlQ&s",
+    "description": "An epic tale of life in America's unforgiving heartland, featuring Arthur Morgan and the Van der Linde gang.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7a",
+        "user_id": "900001",
+        "rating": 5,
+        "comment": "Emotional masterpiece! Arthur's story had me in tears.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7b",
+        "user_id": "900002",
+        "rating": 5,
+        "comment": "Most realistic open world ever created. Incredible attention to detail!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7c",
+        "user_id": "900003",
+        "rating": 4,
+        "comment": "Beautiful game but controls feel clunky and slow.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7d",
+        "user_id": "900004",
+        "rating": 5,
+        "comment": "Best Rockstar game ever! Graphics are mind-blowing.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7e",
+        "user_id": "900005",
+        "rating": 4,
+        "comment": "Horse mechanics are fantastic. Bond with your horse feels real!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7f",
+        "user_id": "900006",
+        "rating": 5,
+        "comment": "Writing and voice acting are top-tier. Phenomenal storytelling!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7g",
+        "user_id": "900007",
+        "rating": 3,
+        "comment": "Too slow-paced for me. Takes forever to get anywhere.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7h",
+        "user_id": "900008",
+        "rating": 5,
+        "comment": "Camp interactions and gang dynamics are incredibly well done!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7i",
+        "user_id": "900009",
+        "rating": 4,
+        "comment": "Wildlife behavior is so realistic. Love hunting and fishing!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7j",
+        "user_id": "900010",
+        "rating": 5,
+        "comment": "Saint Denis feels like a real living city. Amazing world design!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7k",
+        "user_id": "900011",
+        "rating": 2,
+        "comment": "Online mode is a grind-fest. Story is great though.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7l",
+        "user_id": "900012",
+        "rating": 5,
+        "comment": "Every sunset looks like a painting. Most beautiful game ever!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7m",
+        "user_id": "900013",
+        "rating": 4,
+        "comment": "Gunplay feels weighty and satisfying. Great combat!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7n",
+        "user_id": "900014",
+        "rating": 5,
+        "comment": "Dutch's descent into madness is brilliantly portrayed!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7o",
+        "user_id": "900015",
+        "rating": 4,
+        "comment": "Side missions are as good as main story. Quality content!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7p",
+        "user_id": "900016",
+        "rating": 3,
+        "comment": "Great game but missions are too linear and restrictive.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7q",
+        "user_id": "900017",
+        "rating": 5,
+        "comment": "Music and sound design are absolutely perfect!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7r",
+        "user_id": "900018",
+        "rating": 4,
+        "comment": "Photography mode is incredible. Spent hours taking screenshots!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7s",
+        "user_id": "900019",
+        "rating": 1,
+        "comment": "PC port was a disaster at launch. Terrible optimization.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b7t",
+        "user_id": "900020",
+        "rating": 5,
+        "comment": "Best western game ever made. Setting the gold standard!",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.6,
+      "total_reviews": 378,
+      "positive_reviews": 342,
+      "negative_reviews": 36
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7b8",
+    "name": "Fortnite",
+    "abbreviation": "FN",
+    "genre": "Battle Royale",
+    "release_year": 2017,
+    "developer": "Epic Games",
+    "platforms": ["PC", "Mobile", "PlayStation", "Xbox", "Nintendo Switch"],
+    "image": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cm9wwjg2r2n9e08n4hrfeouns",
+    "description": "A battle royale game where 100 players fight to be the last one standing while building structures.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8a",
+        "user_id": "1000001",
+        "rating": 4,
+        "comment": "Building mechanics are unique and fun! Love the creativity.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8b",
+        "user_id": "1000002",
+        "rating": 2,
+        "comment": "Too many sweaty builders. Can't compete anymore.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8c",
+        "user_id": "1000003",
+        "rating": 3,
+        "comment": "Fun with friends but solo play can be frustrating.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8d",
+        "user_id": "1000004",
+        "rating": 5,
+        "comment": "Constant updates keep it fresh! Love the new seasons.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8e",
+        "user_id": "1000005",
+        "rating": 1,
+        "comment": "Game has become too complex. Miss the simple early days.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8f",
+        "user_id": "1000006",
+        "rating": 4,
+        "comment": "Great for kids! Colorful graphics and fun emotes.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8g",
+        "user_id": "1000007",
+        "rating": 3,
+        "comment": "Decent battle royale but building gives unfair advantages.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8h",
+        "user_id": "1000008",
+        "rating": 4,
+        "comment": "Cross-platform play is seamless. Play with all my friends!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8i",
+        "user_id": "1000009",
+        "rating": 2,
+        "comment": "Shotgun damage is inconsistent. Too much RNG.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8j",
+        "user_id": "1000010",
+        "rating": 5,
+        "comment": "Collaborations with Marvel and Star Wars are incredible!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8k",
+        "user_id": "1000011",
+        "rating": 3,
+        "comment": "Zero Build mode is good but lacks the uniqueness.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8l",
+        "user_id": "1000012",
+        "rating": 4,
+        "comment": "Creative mode is like Minecraft but better graphics!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8m",
+        "user_id": "1000013",
+        "rating": 1,
+        "comment": "Pay-to-win skins and competitive advantage items.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8n",
+        "user_id": "1000014",
+        "rating": 4,
+        "comment": "Save the World mode is underrated. Great PvE content!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8o",
+        "user_id": "1000015",
+        "rating": 3,
+        "comment": "Good game but community can be toxic to new players.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8p",
+        "user_id": "1000016",
+        "rating": 2,
+        "comment": "Building system is too complicated for casual players.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8q",
+        "user_id": "1000017",
+        "rating": 5,
+        "comment": "Live events are spectacular! Travis Scott concert was epic!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8r",
+        "user_id": "1000018",
+        "rating": 3,
+        "comment": "Weapon variety is good but bloom mechanics are annoying.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8s",
+        "user_id": "1000019",
+        "rating": 4,
+        "comment": "Party Royale mode is perfect for hanging out with friends!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b8t",
+        "user_id": "1000020",
+        "rating": 2,
+        "comment": "SBMM makes games too sweaty. No casual fun anymore.",
+        "label": "negative"
+      }
+    ],
+    "statistics": {
+      "average_rating": 3.7,
+      "total_reviews": 612,
+      "positive_reviews": 428,
+      "negative_reviews": 184
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7b9",
+    "name": "Valorant",
+    "abbreviation": "VAL",
+    "genre": "Tactical Shooter",
+    "release_year": 2020,
+    "developer": "Riot Games",
+    "platforms": ["PC"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR15NEOPAkvFsU4oUBgZ5jxbnQEF5ioUV8EUw&s",
+    "description": "A tactical first-person shooter where teams of agents with unique abilities compete in rounds.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9a",
+        "user_id": "1100001",
+        "rating": 5,
+        "comment": "Perfect blend of CS:GO mechanics and Overwatch abilities!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9b",
+        "user_id": "1100002",
+        "rating": 4,
+        "comment": "Tactical gameplay requires real skill and teamwork. Love it!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9c",
+        "user_id": "1100003",
+        "rating": 3,
+        "comment": "Good game but can be frustrating with bad teammates.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9d",
+        "user_id": "1100004",
+        "rating": 5,
+        "comment": "Agent abilities are well-balanced and unique. Great design!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9e",
+        "user_id": "1100005",
+        "rating": 2,
+        "comment": "Anti-cheat is too invasive. Vanguard runs at kernel level.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9f",
+        "user_id": "1100006",
+        "rating": 4,
+        "comment": "Maps are well-designed with multiple strategic routes.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9g",
+        "user_id": "1100007",
+        "rating": 5,
+        "comment": "Ranked system is fair and climbing feels rewarding!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9h",
+        "user_id": "1100008",
+        "rating": 3,
+        "comment": "Learning curve is steep but worth it for competitive play.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9i",
+        "user_id": "1100009",
+        "rating": 4,
+        "comment": "Weapon skins are beautiful but overpriced unfortunately.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9j",
+        "user_id": "1100010",
+        "rating": 1,
+        "comment": "Too many smurfs in low ranks. Ruins new player experience.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9k",
+        "user_id": "1100011",
+        "rating": 5,
+        "comment": "Esports scene is exciting! VCT tournaments are amazing!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9l",
+        "user_id": "1100012",
+        "rating": 4,
+        "comment": "Communication is key. Voice chat quality is excellent.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9m",
+        "user_id": "1100013",
+        "rating": 2,
+        "comment": "Run and gun mechanics feel inconsistent and random.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9n",
+        "user_id": "1100014",
+        "rating": 4,
+        "comment": "Spike Rush mode is perfect for quick games!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9o",
+        "user_id": "1100015",
+        "rating": 3,
+        "comment": "Good tactical shooter but lacks innovation over CS:GO.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9p",
+        "user_id": "1100016",
+        "rating": 5,
+        "comment": "Jett and Reyna are so fun to play! Love aggressive agents.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9q",
+        "user_id": "1100017",
+        "rating": 4,
+        "comment": "Regular updates and new agents keep meta fresh!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9r",
+        "user_id": "1100018",
+        "rating": 2,
+        "comment": "Toxic community ruins the experience. Need better moderation.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9s",
+        "user_id": "1100019",
+        "rating": 4,
+        "comment": "Crosshair placement and positioning matter more than aim!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7b9t",
+        "user_id": "1100020",
+        "rating": 3,
+        "comment": "Decent free-to-play model but battle pass could be better.",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.2,
+      "total_reviews": 298,
+      "positive_reviews": 238,
+      "negative_reviews": 60
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7c1",
+    "name": "Call of Duty: Warzone",
+    "abbreviation": "COD:WZ",
+    "genre": "Battle Royale",
+    "release_year": 2020,
+    "developer": "Infinity Ward",
+    "platforms": ["PC", "PlayStation", "Xbox"],
+    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/02/call-of-duty-warzone.jpg",
+    "description": "A free-to-play battle royale game set in the Call of Duty universe with up to 150 players.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1a",
+        "user_id": "1200001",
+        "rating": 4,
+        "comment": "Love the large-scale battles! 150 players is intense.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1b",
+        "user_id": "1200002",
+        "rating": 3,
+        "comment": "Good gunplay but too many hackers ruining matches.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1c",
+        "user_id": "1200003",
+        "rating": 2,
+        "comment": "SBMM makes every game feel like a tournament. Too sweaty.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1d",
+        "user_id": "1200004",
+        "rating": 5,
+        "comment": "Verdansk was amazing! Best battle royale map ever created.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1e",
+        "user_id": "1200005",
+        "rating": 1,
+        "comment": "Constant updates break the game. Optimization is terrible.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1f",
+        "user_id": "1200006",
+        "rating": 4,
+        "comment": "Great with squad! Communication and teamwork essential.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1g",
+        "user_id": "1200007",
+        "rating": 3,
+        "comment": "Rebirth Island is more fun than the main map.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1h",
+        "user_id": "1200008",
+        "rating": 4,
+        "comment": "Weapon customization is incredibly detailed and satisfying!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1i",
+        "user_id": "1200009",
+        "rating": 2,
+        "comment": "Too much emphasis on microtransactions and cosmetics.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1j",
+        "user_id": "1200010",
+        "rating": 5,
+        "comment": "Free-to-play done right! No pay-to-win mechanics.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1k",
+        "user_id": "1200011",
+        "rating": 3,
+        "comment": "Good concept but execution has too many issues.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1l",
+        "user_id": "1200012",
+        "rating": 4,
+        "comment": "Gulag system is brilliant! Second chances add tension.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1m",
+        "user_id": "1200013",
+        "rating": 1,
+        "comment": "Broken anti-cheat allows blatant cheaters to continue.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1n",
+        "user_id": "1200014",
+        "rating": 4,
+        "comment": "Cross-platform play works perfectly with friends!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1o",
+        "user_id": "1200015",
+        "rating": 3,
+        "comment": "Decent graphics but could use better optimization.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1p",
+        "user_id": "1200016",
+        "rating": 2,
+        "comment": "Audio bugs make it hard to hear enemy footsteps.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1q",
+        "user_id": "1200017",
+        "rating": 5,
+        "comment": "DMZ mode is incredibly fun! Love the extraction gameplay.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1r",
+        "user_id": "1200018",
+        "rating": 4,
+        "comment": "Plunder mode is great for warming up and practice!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1s",
+        "user_id": "1200019",
+        "rating": 2,
+        "comment": "Too many game-breaking bugs and glitches every season.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c1t",
+        "user_id": "1200020",
+        "rating": 3,
+        "comment": "Fun battle royale but needs better map rotation.",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 3.8,
+      "total_reviews": 445,
+      "positive_reviews": 312,
+      "negative_reviews": 133
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7c2",
+    "name": "Apex Legends",
+    "abbreviation": "AL",
+    "genre": "Battle Royale",
+    "release_year": 2019,
+    "developer": "Respawn Entertainment",
+    "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch", "Mobile"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQRl6R_zYuHM8-QBoLkVeYF-ohFGg4nDnZLQ&s",
+    "description": "A hero-based battle royale game featuring unique characters called Legends with special abilities.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2a",
+        "user_id": "1300001",
+        "rating": 5,
+        "comment": "Best hero shooter mechanics! Legend abilities are perfectly balanced.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2b",
+        "user_id": "1300002",
+        "rating": 4,
+        "comment": "Smooth gunplay and movement system. Love the sliding mechanics!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2c",
+        "user_id": "1300003",
+        "rating": 3,
+        "comment": "Good BR but third-partying is frustrating in ranked.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2d",
+        "user_id": "1300004",
+        "rating": 5,
+        "comment": "Respawn system is genius! No more watching teammates play.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2e",
+        "user_id": "1300005",
+        "rating": 2,
+        "comment": "Server issues and lag make competitive play impossible.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2f",
+        "user_id": "1300006",
+        "rating": 4,
+        "comment": "Each Legend feels unique and viable. Great character design!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2g",
+        "user_id": "1300007",
+        "rating": 1,
+        "comment": "Matchmaking puts me with pros when I'm casual. Broken SBMM.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2h",
+        "user_id": "1300008",
+        "rating": 5,
+        "comment": "Kings Canyon nostalgia! Best battle royale map design ever.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2i",
+        "user_id": "1300009",
+        "rating": 4,
+        "comment": "Ping system revolutionized team communication without mics!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2j",
+        "user_id": "1300010",
+        "rating": 3,
+        "comment": "Good game but Wraith mains always disconnect when knocked.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2k",
+        "user_id": "1300011",
+        "rating": 4,
+        "comment": "Titanfall movement mechanics translate perfectly to BR!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2l",
+        "user_id": "1300012",
+        "rating": 2,
+        "comment": "Too many hackers and cheaters in high-level ranked.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2m",
+        "user_id": "1300013",
+        "rating": 5,
+        "comment": "Arenas mode is perfect for aim training and practice!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2n",
+        "user_id": "1300014",
+        "rating": 4,
+        "comment": "Weapon balance is generally good. Love the Wingman!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2o",
+        "user_id": "1300015",
+        "rating": 3,
+        "comment": "Decent graphics but could use better optimization.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2p",
+        "user_id": "1300016",
+        "rating": 1,
+        "comment": "Audio bugs make it impossible to hear enemies approaching.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2q",
+        "user_id": "1300017",
+        "rating": 5,
+        "comment": "Cross-progression finally! Can play on any platform now.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2r",
+        "user_id": "1300018",
+        "rating": 4,
+        "comment": "Battle pass progression feels fair and rewarding!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2s",
+        "user_id": "1300019",
+        "rating": 2,
+        "comment": "Server stability issues persist after years of complaints.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c2t",
+        "user_id": "1300020",
+        "rating": 4,
+        "comment": "Fast-paced gameplay keeps me coming back for more!",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.0,
+      "total_reviews": 367,
+      "positive_reviews": 294,
+      "negative_reviews": 73
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7c4",
+    "name": "Overwatch 2",
+    "abbreviation": "OW2",
+    "genre": "Hero Shooter",
+    "release_year": 2022,
+    "developer": "Blizzard Entertainment",
+    "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHPuZoqhrXRpmj2m_soh3Z8fGNRjW9i6HkcQ&s",
+    "description": "A team-based multiplayer first-person shooter featuring diverse heroes with unique abilities.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4a",
+        "user_id": "1500001",
+        "rating": 3,
+        "comment": "5v5 format is different but takes getting used to. Mixed feelings.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4b",
+        "user_id": "1500002",
+        "rating": 2,
+        "comment": "Feels like a patch disguised as a sequel. Where's the content?",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4c",
+        "user_id": "1500003",
+        "rating": 4,
+        "comment": "Push mode is really fun! New game modes add variety.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4d",
+        "user_id": "1500004",
+        "rating": 1,
+        "comment": "Monetization is predatory. Miss the loot boxes honestly.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4e",
+        "user_id": "1500005",
+        "rating": 4,
+        "comment": "Junker Queen is awesome! Love the new heroes added.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4f",
+        "user_id": "1500006",
+        "rating": 3,
+        "comment": "Graphics update looks good but gameplay feels similar.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4g",
+        "user_id": "1500007",
+        "rating": 2,
+        "comment": "Queue times are terrible and matchmaking is broken.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4h",
+        "user_id": "1500008",
+        "rating": 5,
+        "comment": "Tank changes make the role more engaging and fun!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4i",
+        "user_id": "1500009",
+        "rating": 3,
+        "comment": "Good hero shooter but lacks innovation over original.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4j",
+        "user_id": "1500010",
+        "rating": 4,
+        "comment": "Cross-platform progression is finally here! Love it!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4k",
+        "user_id": "1500011",
+        "rating": 1,
+        "comment": "Battle pass progression is way too slow and grindy.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4l",
+        "user_id": "1500012",
+        "rating": 4,
+        "comment": "Competitive mode feels more balanced with role queue.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4m",
+        "user_id": "1500013",
+        "rating": 2,
+        "comment": "Server stability issues plague launch. Disconnects everywhere.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4n",
+        "user_id": "1500014",
+        "rating": 3,
+        "comment": "Free-to-play model attracts new players but hurts veterans.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4o",
+        "user_id": "1500015",
+        "rating": 4,
+        "comment": "Workshop mode has incredible community creations!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4p",
+        "user_id": "1500016",
+        "rating": 2,
+        "comment": "Missing beloved maps and modes from original game.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4q",
+        "user_id": "1500017",
+        "rating": 5,
+        "comment": "Kiriko is perfectly designed! Her abilities feel great.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4r",
+        "user_id": "1500018",
+        "rating": 3,
+        "comment": "Decent improvements but feels incremental rather than revolutionary.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4s",
+        "user_id": "1500019",
+        "rating": 1,
+        "comment": "Blizzard ruined a good thing with corporate greed.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c4t",
+        "user_id": "1500020",
+        "rating": 4,
+        "comment": "Team coordination still the key to success. Fun with friends!",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 3.4,
+      "total_reviews": 523,
+      "positive_reviews": 289,
+      "negative_reviews": 234
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7c5",
+    "name": "Genshin Impact",
+    "abbreviation": "GI",
+    "genre": "Action RPG",
+    "release_year": 2020,
+    "developer": "miHoYo",
+    "platforms": ["PC", "Mobile", "PlayStation"],
+    "image": "https://fastcdn.hoyoverse.com/content-v2/hk4e/160641/800d47950288fc475d8dd69d1a1f34ba_4594865568123395645.jpg",
+    "description": "An open-world action RPG with gacha mechanics set in the fantasy world of Teyvat.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5a",
+        "user_id": "1600001",
+        "rating": 5,
+        "comment": "Beautiful open world with incredible exploration! Teyvat is magical.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5b",
+        "user_id": "1600002",
+        "rating": 4,
+        "comment": "Gacha system is addictive but expensive. Great characters though!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5c",
+        "user_id": "1600003",
+        "rating": 3,
+        "comment": "Good story but too much dialogue and text. Pacing issues.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5d",
+        "user_id": "1600004",
+        "rating": 5,
+        "comment": "Elemental reaction system is genius! Combat depth is amazing.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5e",
+        "user_id": "1600005",
+        "rating": 2,
+        "comment": "Predatory monetization targeting gambling addiction. Unethical.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5f",
+        "user_id": "1600006",
+        "rating": 4,
+        "comment": "Soundtrack is absolutely phenomenal! Yu-Peng Chen is a genius.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5g",
+        "user_id": "1600007",
+        "rating": 1,
+        "comment": "Terrible resin system limits playtime artificially. Cash grab.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5h",
+        "user_id": "1600008",
+        "rating": 5,
+        "comment": "Character designs are top-tier! Ayaka and Ganyu are perfection.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5i",
+        "user_id": "1600009",
+        "rating": 4,
+        "comment": "Free content is surprisingly generous for a mobile game!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5j",
+        "user_id": "1600010",
+        "rating": 3,
+        "comment": "Co-op is fun but limited. Wish more content was multiplayer.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5k",
+        "user_id": "1600011",
+        "rating": 4,
+        "comment": "Regular updates with new regions keep the game fresh!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5l",
+        "user_id": "1600012",
+        "rating": 2,
+        "comment": "Endgame content is lacking. Nothing to do after exploration.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5m",
+        "user_id": "1600013",
+        "rating": 5,
+        "comment": "Liyue and Inazuma are breathtakingly beautiful regions!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5n",
+        "user_id": "1600014",
+        "rating": 4,
+        "comment": "Voice acting in multiple languages is excellent quality!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5o",
+        "user_id": "1600015",
+        "rating": 3,
+        "comment": "Artifact RNG is frustrating but character building is rewarding.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5p",
+        "user_id": "1600016",
+        "rating": 1,
+        "comment": "Boring daily commissions feel like chores. Tedious gameplay loop.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5q",
+        "user_id": "1600017",
+        "rating": 5,
+        "comment": "Spiral Abyss provides excellent endgame challenge for whales!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5r",
+        "user_id": "1600018",
+        "rating": 4,
+        "comment": "Character stories and quests are emotionally engaging!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5s",
+        "user_id": "1600019",
+        "rating": 2,
+        "comment": "Weapon banner is a scam. Epitomized Path doesn't help much.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c5t",
+        "user_id": "1600020",
+        "rating": 3,
+        "comment": "Good mobile port but controls feel clunky on console.",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.1,
+      "total_reviews": 456,
+      "positive_reviews": 342,
+      "negative_reviews": 114
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7c6",
+    "name": "FIFA 23",
+    "abbreviation": "FIFA23",
+    "genre": "Sports",
+    "release_year": 2022,
+    "developer": "EA Sports",
+    "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaA2Y3XswCuLKeusaRx3lWEdeufSt4Z7J2XQ&s",
+    "description": "The latest installment in the FIFA football simulation series with updated teams and mechanics.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6a",
+        "user_id": "1700001",
+        "rating": 4,
+        "comment": "HyperMotion2 technology makes gameplay feel more realistic!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6b",
+        "user_id": "1700002",
+        "rating": 2,
+        "comment": "Same game every year with roster updates. Nothing new.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6c",
+        "user_id": "1700003",
+        "rating": 3,
+        "comment": "Ultimate Team is fun but pack odds are terrible.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6d",
+        "user_id": "1700004",
+        "rating": 4,
+        "comment": "Career mode improvements make management more engaging!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6e",
+        "user_id": "1700005",
+        "rating": 1,
+        "comment": "Scripting and momentum make competitive play feel rigged.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6f",
+        "user_id": "1700006",
+        "rating": 5,
+        "comment": "Women's football inclusion is fantastic! Long overdue feature.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6g",
+        "user_id": "1700007",
+        "rating": 3,
+        "comment": "Graphics look good but gameplay mechanics need overhaul.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6h",
+        "user_id": "1700008",
+        "rating": 4,
+        "comment": "Pro Clubs with friends is the best FIFA experience!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6i",
+        "user_id": "1700009",
+        "rating": 2,
+        "comment": "Microtransactions ruin the game balance. Pay-to-win mechanics.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6j",
+        "user_id": "1700010",
+        "rating": 4,
+        "comment": "Volta Football is a fun casual mode for quick games!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6k",
+        "user_id": "1700011",
+        "rating": 3,
+        "comment": "AI defending improvements but attacking still feels scripted.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6l",
+        "user_id": "1700012",
+        "rating": 1,
+        "comment": "Server lag makes online matches unplayable during peak hours.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6m",
+        "user_id": "1700013",
+        "rating": 5,
+        "comment": "Crossplay finally allows me to play with friends on all platforms!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6n",
+        "user_id": "1700014",
+        "rating": 4,
+        "comment": "World Cup mode brings back nostalgic tournament atmosphere!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6o",
+        "user_id": "1700015",
+        "rating": 2,
+        "comment": "Squad Battles rewards are terrible for time investment required.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6p",
+        "user_id": "1700016",
+        "rating": 3,
+        "comment": "Decent football simulation but lacks innovation year over year.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6q",
+        "user_id": "1700017",
+        "rating": 4,
+        "comment": "Commentary is improved but still repetitive after many matches.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6r",
+        "user_id": "1700018",
+        "rating": 2,
+        "comment": "Division Rivals matchmaking puts me against much better players.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6s",
+        "user_id": "1700019",
+        "rating": 5,
+        "comment": "Player animations and celebrations are incredibly lifelike!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c6t",
+        "user_id": "1700020",
+        "rating": 3,
+        "comment": "Good entry point for newcomers but veterans want more changes.",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 3.6,
+      "total_reviews": 389,
+      "positive_reviews": 245,
+      "negative_reviews": 144
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7c7",
+    "name": "Rocket League",
+    "abbreviation": "RL",
+    "genre": "Sports",
+    "release_year": 2015,
+    "developer": "Psyonix",
+    "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"],
+    "image": "https://cellphones.com.vn/sforum/wp-content/uploads/2022/02/rl-platform-keyart-2019-2021-04-13.jpg",
+    "description": "A unique sports game combining soccer with rocket-powered cars in a physics-based environment.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7a",
+        "user_id": "1800001",
+        "rating": 5,
+        "comment": "Perfect blend of soccer and cars! Unique concept executed flawlessly.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7b",
+        "user_id": "1800002",
+        "rating": 4,
+        "comment": "Easy to learn, impossible to master. Incredibly high skill ceiling!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7c",
+        "user_id": "1800003",
+        "rating": 5,
+        "comment": "Best physics engine in gaming! Every match feels fair and skill-based.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7d",
+        "user_id": "1800004",
+        "rating": 4,
+        "comment": "Competitive ranked system is perfectly balanced and rewarding!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7e",
+        "user_id": "1800005",
+        "rating": 3,
+        "comment": "Fun game but toxic community can ruin the experience.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7f",
+        "user_id": "1800006",
+        "rating": 5,
+        "comment": "Cross-platform play works flawlessly across all systems!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7g",
+        "user_id": "1800007",
+        "rating": 4,
+        "comment": "Training packs help improve mechanics efficiently. Great system!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7h",
+        "user_id": "1800008",
+        "rating": 2,
+        "comment": "Smurfing problem makes lower ranks frustrating for new players.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7i",
+        "user_id": "1800009",
+        "rating": 5,
+        "comment": "RLCS esports scene is incredible! Most exciting tournaments to watch.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7j",
+        "user_id": "1800010",
+        "rating": 4,
+        "comment": "Free-to-play transition brought in tons of new players!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7k",
+        "user_id": "1800011",
+        "rating": 3,
+        "comment": "Good game but servers occasionally have lag spikes.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7l",
+        "user_id": "1800012",
+        "rating": 5,
+        "comment": "Car customization options are endless! Love collecting items.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7m",
+        "user_id": "1800013",
+        "rating": 4,
+        "comment": "Rumble mode is chaotic fun! Perfect party game mode.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7n",
+        "user_id": "1800014",
+        "rating": 1,
+        "comment": "Matchmaking puts me with terrible teammates constantly. Unbalanced.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7o",
+        "user_id": "1800015",
+        "rating": 5,
+        "comment": "Aerial mechanics feel amazing once you master them!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7p",
+        "user_id": "1800016",
+        "rating": 4,
+        "comment": "Workshop maps on PC add incredible replay value!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7q",
+        "user_id": "1800017",
+        "rating": 3,
+        "comment": "Casual modes are fun but ranked anxiety is real.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7r",
+        "user_id": "1800018",
+        "rating": 2,
+        "comment": "Epic Games monetization changes feel more predatory now.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7s",
+        "user_id": "1800019",
+        "rating": 5,
+        "comment": "Dropshot and Hoops modes add great variety to core gameplay!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c7t",
+        "user_id": "1800020",
+        "rating": 4,
+        "comment": "Simple concept but incredibly addictive! One more game always!",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.4,
+      "total_reviews": 312,
+      "positive_reviews": 281,
+      "negative_reviews": 31
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7c8",
+    "name": "Fall Guys",
+    "abbreviation": "FG",
+    "genre": "Party",
+    "release_year": 2020,
+    "developer": "Mediatonic",
+    "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch", "Mobile"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrh7Egxsi4NcV9l48hTTIsiCwhWgq253aPRg&s",
+    "description": "A colorful battle royale party game where players compete in obstacle courses and mini-games.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8a",
+        "user_id": "1900001",
+        "rating": 4,
+        "comment": "Colorful and chaotic fun! Perfect party game for all ages.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8b",
+        "user_id": "1900002",
+        "rating": 3,
+        "comment": "Fun initially but gets repetitive with limited game modes.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8c",
+        "user_id": "1900003",
+        "rating": 5,
+        "comment": "Became a cultural phenomenon! Everyone was playing during lockdown.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8d",
+        "user_id": "1900004",
+        "rating": 2,
+        "comment": "Hype died quickly. Not enough content to keep interest long-term.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8e",
+        "user_id": "1900005",
+        "rating": 4,
+        "comment": "Costume designs are adorable! Love collecting new outfits.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8f",
+        "user_id": "1900006",
+        "rating": 3,
+        "comment": "Physics can feel inconsistent and frustrating sometimes.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8g",
+        "user_id": "1900007",
+        "rating": 5,
+        "comment": "Free-to-play relaunch brought back the magic! Great comeback.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8h",
+        "user_id": "1900008",
+        "rating": 1,
+        "comment": "Cheaters and hackers ruined the experience at launch.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8i",
+        "user_id": "1900009",
+        "rating": 4,
+        "comment": "Cross-platform play lets me compete with friends everywhere!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8j",
+        "user_id": "1900010",
+        "rating": 3,
+        "comment": "Some minigames are more fun than others. Needs variety.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8k",
+        "user_id": "1900011",
+        "rating": 4,
+        "comment": "Battle pass progression feels fair and achievable!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8l",
+        "user_id": "1900012",
+        "rating": 2,
+        "comment": "Latency issues make precise platforming feel unfair.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8m",
+        "user_id": "1900013",
+        "rating": 5,
+        "comment": "Collaboration events with other games are creative and fun!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8n",
+        "user_id": "1900014",
+        "rating": 4,
+        "comment": "Great stress relief game! Impossible to stay angry while playing.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8o",
+        "user_id": "1900015",
+        "rating": 3,
+        "comment": "Cute aesthetic but gameplay depth is quite shallow.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8p",
+        "user_id": "1900016",
+        "rating": 1,
+        "comment": "Servers were terrible at peak popularity. Constant disconnects.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8q",
+        "user_id": "1900017",
+        "rating": 4,
+        "comment": "Team games require actual coordination! More strategic than expected.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8r",
+        "user_id": "1900018",
+        "rating": 3,
+        "comment": "Good casual game but lacks competitive depth for serious players.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8s",
+        "user_id": "1900019",
+        "rating": 5,
+        "comment": "Stumbling animations never get old! Pure joy in digital form.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c8t",
+        "user_id": "1900020",
+        "rating": 2,
+        "comment": "RNG elements make skill matter less than luck.",
+        "label": "negative"
+      }
+    ],
+    "statistics": {
+      "average_rating": 3.8,
+      "total_reviews": 267,
+      "positive_reviews": 198,
+      "negative_reviews": 69
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7c9",
+    "name": "World of Warcraft",
+    "abbreviation": "WoW",
+    "genre": "MMORPG",
+    "release_year": 2004,
+    "developer": "Blizzard Entertainment",
+    "platforms": ["PC", "Mac"],
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAFUNvqA7aFn55qWVCCMfnzlImLdJ5HLzKBQ&s",
+    "description": "A massively multiplayer online role-playing game set in the Warcraft fantasy universe.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9a",
+        "user_id": "2000001",
+        "rating": 5,
+        "comment": "Legendary MMO that defined the genre! Still the gold standard.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9b",
+        "user_id": "2000002",
+        "rating": 4,
+        "comment": "Dragonflight expansion brought back the magic! Love the new zones.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9c",
+        "user_id": "2000003",
+        "rating": 3,
+        "comment": "Great game but time investment required is overwhelming.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9d",
+        "user_id": "2000004",
+        "rating": 2,
+        "comment": "Shadowlands was terrible. Borrowed power systems need to go.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9e",
+        "user_id": "2000005",
+        "rating": 5,
+        "comment": "Raiding with guild is the best multiplayer experience in gaming!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9f",
+        "user_id": "2000006",
+        "rating": 4,
+        "comment": "Character progression and class design are incredibly deep!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9g",
+        "user_id": "2000007",
+        "rating": 1,
+        "comment": "Monthly subscription in 2024 is outdated business model.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9h",
+        "user_id": "2000008",
+        "rating": 4,
+        "comment": "Mythic+ dungeons provide perfect endgame challenge scaling!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9i",
+        "user_id": "2000009",
+        "rating": 3,
+        "comment": "PvP balance is always problematic but Arenas are still fun.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9j",
+        "user_id": "2000010",
+        "rating": 5,
+        "comment": "Azeroth feels like a living world with rich lore and history!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9k",
+        "user_id": "2000011",
+        "rating": 2,
+        "comment": "Grinding reputation and dailies feels like a second job.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9l",
+        "user_id": "2000012",
+        "rating": 4,
+        "comment": "Guild social aspect keeps me playing. Made lifelong friends!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9m",
+        "user_id": "2000013",
+        "rating": 3,
+        "comment": "Graphics engine shows its age but art style holds up well.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9n",
+        "user_id": "2000014",
+        "rating": 1,
+        "comment": "Activision Blizzard controversies make it hard to support game.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9o",
+        "user_id": "2000015",
+        "rating": 5,
+        "comment": "Classic WoW brought back the nostalgia perfectly!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9p",
+        "user_id": "2000016",
+        "rating": 4,
+        "comment": "Profession system rework in Dragonflight is excellent!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9q",
+        "user_id": "2000017",
+        "rating": 2,
+        "comment": "Too many systems and currencies. Game feels overly complex now.",
+        "label": "negative"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9r",
+        "user_id": "2000018",
+        "rating": 3,
+        "comment": "Good MMO but other games offer similar experience now.",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9s",
+        "user_id": "2000019",
+        "rating": 5,
+        "comment": "Transmog system lets me create amazing character appearances!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7c9t",
+        "user_id": "2000020",
+        "rating": 4,
+        "comment": "Dragon riding mechanics in new expansion feel incredible!",
+        "label": "positive"
+      }
+    ],
+    "statistics": {
+      "average_rating": 4.2,
+      "total_reviews": 445,
+      "positive_reviews": 356,
+      "negative_reviews": 89
+    }
+  },
+  {
+    "_id": "64b7f9e2c3a1f2b4d5e6f7a8",
+    "name": "Counter-Strike: GO",
+    "abbreviation": "CSGO",
+    "genre": "First-Person Shooter",
+    "release_year": 2012,
+    "developer": "Valve Corporation",
+    "platforms": ["PC", "Mac", "Linux"],
+    "image": "https://ih1.redbubble.net/image.1123456681.4226/flat,750x,075,f-pad,750x1000,f8f8f8.u2.jpg",
+    "description": "A multiplayer first-person shooter game that pits two teams against each other: Terrorists and Counter-Terrorists.",
+    "reviews": [
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7a9",
+        "user_id": "123456",
+        "rating": 5,
+        "comment": "An amazing game with great mechanics!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7a7",
+        "user_id": "98798",
+        "rating": 4,
+        "comment": "Fantasticcccccccccc",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7a6",
+        "user_id": "12753",
+        "rating": 4,
+        "comment": "A well-teamwork game!",
+        "label": "positive"
+      },
+      {
+        "_id": "64b7f9e2c3a1f2b4d5e6f7a5",
+        "user_id": "12751",
+        "rating": 2,
+        "comment": "Toxic, Bad game!",
+        "label": "negative"
+      }
+    ],
+    "statistics": {
+      "average_rating": 3.8,
+      "total_reviews": 489,
+      "positive_reviews": 234,
+      "negative_reviews": 255
+    }
+  }
+]

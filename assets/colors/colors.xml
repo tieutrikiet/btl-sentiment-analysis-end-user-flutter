@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Viral/Vibrant -->
+    <color name="primary1">#FF6B35</color>  <!-- Electric Orange -->
+    <color name="primary2">#E63946</color>  <!-- Crimson Red -->
+    <color name="primary3">#F77F00</color>  <!-- Orange -->
+    <color name="primary4">#FCBF49</color>  <!-- Golden Yellow -->
+    <color name="primary5">#F72585</color>  <!-- Hot Pink -->
+    
+    <!-- Secondary Colors - Viral/Vibrant -->
+    <color name="secondary1">#7209B7</color> <!-- Electric Purple -->
+    <color name="secondary2">#560BAD</color> <!-- Deep Purple -->
+    <color name="secondary3">#480CA8</color> <!-- Royal Purple -->
+    <color name="secondary4">#3A0CA3</color> <!-- Indigo -->
+    <color name="secondary5">#3F37C9</color> <!-- Blue Violet -->
+    
+    <!-- Tertiary Colors - Pastel -->
+    <color name="tertiary1">#FFB3C6</color> <!-- Pastel Pink -->
+    <color name="tertiary2">#FFCCCB</color> <!-- Light Pink -->
+    <color name="tertiary3">#FFE5B4</color> <!-- Peach -->
+    <color name="tertiary4">#B4E7CE</color> <!-- Mint Green -->
+    <color name="tertiary5">#C7CEEA</color> <!-- Lavender -->
+    
+    <!-- Gray Scale -->
+    <color name="gray1">#F8F9FA</color>     <!-- Almost White -->
+    <color name="gray2">#E9ECEF</color>     <!-- Light Gray -->
+    <color name="gray3">#DEE2E6</color>     <!-- Light Medium Gray -->
+    <color name="gray4">#CED4DA</color>     <!-- Medium Gray -->
+    <color name="gray5">#ADB5BD</color>     <!-- Dark Medium Gray -->
+    <color name="gray6">#6C757D</color>     <!-- Dark Gray -->
+    <color name="gray7">#495057</color>     <!-- Darker Gray -->
+    <color name="gray8">#343A40</color>     <!-- Very Dark Gray -->
+    <color name="gray9">#212529</color>     <!-- Almost Black -->
+    
+    <!-- Arbitrary Named Colors - Viral -->
+    <color name="electric_lime">#32FF32</color>
+    <color name="neon_blue">#1B03A3</color>
+    <color name="cyber_yellow">#FFD300</color>
+    <color name="plasma_pink">#FF073A</color>
+    <color name="atomic_orange">#FF8C00</color>
+    <color name="laser_red">#FF073A</color>
+    <color name="volt_green">#39FF14</color>
+    <color name="fusion_purple">#9D00FF</color>
+    
+    <!-- Arbitrary Named Colors - Pastel -->
+    <color name="cotton_candy">#FFBCD9</color>
+    <color name="sky_blue">#87CEEB</color>
+    <color name="mint_cream">#F5FFFA</color>
+    <color name="peach_puff">#FFDAB9</color>
+    <color name="lavender_blush">#FFF0F5</color>
+    <color name="powder_blue">#B0E0E6</color>
+    <color name="misty_rose">#FFE4E1</color>
+    <color name="honeydew">#F0FFF0</color>
+    <color name="alice_blue">#F0F8FF</color>
+    <color name="seashell">#FFF5EE</color>
+    
+    <!-- Special Colors -->
+    <color name="success">#28A745</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#DC3545</color>
+    <color name="info">#17A2B8</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_light">#F5F5F5</color>
+    <color name="surface_dark">#1E1E1E</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary_light">#212529</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_light">#6C757D</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+</resources>
